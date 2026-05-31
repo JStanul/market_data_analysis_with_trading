@@ -1,0 +1,1093 @@
+gpw_stocks:
+- symbol: 06N
+  name: 06MAGNA
+  sector: Działalność inwestycyjna
+- symbol: 11B
+  name: 11BIT
+  sector: Gry
+- symbol: 3RG
+  name: 3RGAMES
+  sector: Gry
+- symbol: 4MS
+  name: 4MASS
+  sector: kosmetyki i chemia gospodarcza
+- symbol: ABE
+  name: ABPL
+  sector: komputery i elektronika
+- symbol: ACG
+  name: ACAUTOGAZ
+  sector: części samochodowe
+- symbol: ACT
+  name: ACTION
+  sector: komputery i elektronika
+- symbol: ADV
+  name: ADIUVO
+  sector: Sprzęt i materiały medyczne
+- symbol: AGO
+  name: AGORA
+  sector: wydawnictwa
+- symbol: AGT
+  name: AGROTON
+  sector: produkcja rolna i rybołówstwo
+- symbol: ALG
+  name: AIGAMES
+  sector: Gry
+- symbol: ALL
+  name: AILLERON
+  sector: oprogramowanie
+- symbol: AWM
+  name: AIRWAY
+  sector: Sprzęt i materiały medyczne
+- symbol: ALR
+  name: ALIOR
+  sector: banki komercyjne
+- symbol: ALE
+  name: ALLEGRO
+  sector: Handel internetowy
+- symbol: AAT
+  name: ALTA
+  sector: sprzedaż nieruchomości
+- symbol: ALI
+  name: ALTUS
+  sector: zarządzanie aktywami
+- symbol: AMB
+  name: AMBRA
+  sector: napoje
+- symbol: AMC
+  name: AMICA
+  sector: sprzęt elektryczny i elektroniczny
+- symbol: EAT
+  name: AMREST
+  sector: hotele i restauracje
+- symbol: ANR
+  name: ANSWEAR
+  sector: Handel internetowy
+- symbol: APT
+  name: APATOR
+  sector: urządzenia elektryczne
+- symbol: APN
+  name: APLISENS
+  sector: urządzenia elektryczne
+- symbol: APE
+  name: APSENERGY
+  sector: urządzenia elektryczne
+- symbol: ARH
+  name: ARCHICOM
+  sector: sprzedaż nieruchomości
+- symbol: ATC
+  name: ARCTIC
+  sector: papier i opakowania
+- symbol: ARL
+  name: ARLEN
+  sector: odzież i obuwie
+- symbol: ART
+  name: ARTIFEX
+  sector: Gry
+- symbol: ASB
+  name: ASBIS
+  sector: komputery i elektronika
+- symbol: ASM
+  name: ASMGROUP
+  sector: reklama i marketing
+- symbol: ABS
+  name: ASSECOBS
+  sector: oprogramowanie
+- symbol: ACP
+  name: ASSECOPOL
+  sector: systemy informatyczne
+- symbol: ASE
+  name: ASSECOSEE
+  sector: oprogramowanie
+- symbol: AST
+  name: ASTARTA
+  sector: produkcja rolna i rybołówstwo
+- symbol: 1AT
+  name: ATAL
+  sector: sprzedaż nieruchomości
+- symbol: ATD
+  name: ATENDE
+  sector: systemy informatyczne
+- symbol: ATP
+  name: ATLANTAPL
+  sector: żywność
+- symbol: ATS
+  name: ATLANTIS
+  sector: Działalność inwestycyjna
+- symbol: ATG
+  name: ATMGRUPA
+  sector: radio i telewizja
+- symbol: ATR
+  name: ATREM
+  sector: instalacje budowlane i telekomunikacyjne
+- symbol: APR
+  name: AUTOPARTN
+  sector: części samochodowe
+- symbol: BBD
+  name: BBIDEV
+  sector: sprzedaż nieruchomości
+- symbol: BFT
+  name: BENEFIT
+  sector: rekreacja i wypoczynek - pozostałe
+- symbol: BST
+  name: BEST
+  sector: Wierzytelności
+- symbol: BCM
+  name: BETACOM
+  sector: oprogramowanie
+- symbol: BCS
+  name: BIGCHEESE
+  sector: Gry
+- symbol: BCX
+  name: BIOCELTIX
+  sector: Biotechnologia
+- symbol: BMX
+  name: BIOMAXIMA
+  sector: Biotechnologia
+- symbol: BIP
+  name: BIOPLANET
+  sector: artykuły codziennego użytku
+- symbol: BIO
+  name: BIOTON
+  sector: Produkcja leków
+- symbol: BLO
+  name: BLOOBER
+  sector: Gry
+- symbol: BNP
+  name: BNPPPL
+  sector: banki komercyjne
+- symbol: LWB
+  name: BOGDANKA
+  sector: górnictwo węgla
+- symbol: BBT
+  name: BOOMBIT
+  sector: Gry
+- symbol: BRS
+  name: BORYSZEW
+  sector: hutnictwo metali nieżelaznych
+- symbol: BOS
+  name: BOS
+  sector: banki komercyjne
+- symbol: BOW
+  name: BOWIM
+  sector: wyroby hutnicze
+- symbol: B24
+  name: BRAND24
+  sector: oprogramowanie
+- symbol: BDX
+  name: BUDIMEX
+  sector: budownictwo ogólne
+- symbol: BMC
+  name: BUMECH
+  sector: urządzenia mechaniczne
+- symbol: CPA
+  name: CAPITAL
+  sector: Działalność inwestycyjna
+- symbol: CAP
+  name: CAPITEA
+  sector: Wierzytelności
+- symbol: CTX
+  name: CAPTORTX
+  sector: Biotechnologia
+- symbol: CSR
+  name: CASPAR
+  sector: zarządzanie aktywami
+- symbol: CAV
+  name: CAVATINA
+  sector: sprzedaż nieruchomości
+- symbol: CCC
+  name: CCC
+  sector: odzież i obuwie
+- symbol: CDR
+  name: CDPROJEKT
+  sector: Gry
+- symbol: CDL
+  name: CDRL
+  sector: odzież i obuwie
+- symbol: CPD
+  name: CELTIC
+  sector: wynajem nieruchomości
+- symbol: CEZ
+  name: CEZ
+  sector: energetyka
+- symbol: CIG
+  name: CIGAMES
+  sector: Gry
+- symbol: CLN
+  name: CLNPHARMA
+  sector: Produkcja leków
+- symbol: CLD
+  name: CLOUD
+  sector: Nowe technologie
+- symbol: CLE
+  name: COALENERG
+  sector: górnictwo węgla
+- symbol: COG
+  name: COGNOR
+  sector: hutnictwo żelaza i stali
+- symbol: CLC
+  name: COLUMBUS
+  sector: energia odnawialna
+- symbol: CMP
+  name: COMP
+  sector: oprogramowanie
+- symbol: CPL
+  name: COMPERIA
+  sector: portale internetowe
+- symbol: CPR
+  name: COMPREMUM
+  sector: materiały budowlane
+- symbol: CRM
+  name: CORMAY
+  sector: Produkcja leków
+- symbol: CPI
+  name: CPIEUROPE
+  sector: wynajem nieruchomości
+- symbol: CRJ
+  name: CREEPYJAR
+  sector: Gry
+- symbol: CRI
+  name: CREOTECH
+  sector: Nowe technologie
+- symbol: CBF
+  name: CYBERFLKS
+  sector: Nowe technologie
+- symbol: CPS
+  name: CYFRPLSAT
+  sector: Telekomunikacja
+- symbol: DAD
+  name: DADELO
+  sector: Handel internetowy
+- symbol: DAT
+  name: DATAWALK
+  sector: oprogramowanie
+- symbol: DBE
+  name: DBENERGY
+  sector: instalacje budowlane i telekomunikacyjne
+- symbol: DBC
+  name: DEBICA
+  sector: części samochodowe
+- symbol: DCR
+  name: DECORA
+  sector: materiały budowlane
+- symbol: DEK
+  name: DEKPOL
+  sector: budownictwo - pozostałe
+- symbol: DEL
+  name: DELKO
+  sector: artykuły spożywcze i szybkozbywalne
+- symbol: DVL
+  name: DEVELIA
+  sector: sprzedaż nieruchomości
+- symbol: DGA
+  name: DGA
+  sector: Usługi dla przedsiębiorstw
+- symbol: DIA
+  name: DIAG
+  sector: Ochrona zdrowia - pozostałe
+- symbol: DIG
+  name: DIGITANET
+  sector: reklama i marketing
+- symbol: DTR
+  name: DIGITREE
+  sector: oprogramowanie
+- symbol: DNP
+  name: DINOPL
+  sector: artykuły codziennego użytku
+- symbol: DMG
+  name: DMGROUP
+  sector: kosmetyki i chemia gospodarcza
+- symbol: DOM
+  name: DOMDEV
+  sector: sprzedaż nieruchomości
+- symbol: DGE
+  name: DRAGOENT
+  sector: Gry
+- symbol: ECB
+  name: ECBSA
+  sector: energetyka
+- symbol: ECH
+  name: ECHO
+  sector: wynajem nieruchomości
+- symbol: EDI
+  name: EDINVEST
+  sector: sprzedaż nieruchomości
+- symbol: ELT
+  name: ELEKTROTI
+  sector: instalacje budowlane i telekomunikacyjne
+- symbol: EKP
+  name: ELKOP
+  sector: wynajem nieruchomości
+- symbol: ENA
+  name: ENEA
+  sector: energetyka
+- symbol: ENE
+  name: ENELMED
+  sector: Szpitale i przychodnie
+- symbol: ENG
+  name: ENERGA
+  sector: energetyka
+- symbol: ENI
+  name: ENERGOINS
+  sector: instalacje budowlane i telekomunikacyjne
+- symbol: ENT
+  name: ENTER
+  sector: transport
+- symbol: EQU
+  name: EQUNICO
+  sector: budownictwo ogólne
+- symbol: ERB
+  name: ERBUD
+  sector: budownictwo przemysłowe
+- symbol: ERG
+  name: ERG
+  sector: tworzywa sztuczne
+- symbol: EAH
+  name: ESOTIQ
+  sector: odzież i obuwie
+- symbol: EST
+  name: ESTAR
+  sector: energia odnawialna
+- symbol: EUC
+  name: EUCO
+  sector: ubezpieczenia - pozostałe
+- symbol: EUR
+  name: EUROCASH
+  sector: artykuły codziennego użytku
+- symbol: EHG
+  name: EUROHOLD
+  sector: ubezpieczenia - pozostałe
+- symbol: ETL
+  name: EUROTEL
+  sector: elektronika użytkowa
+- symbol: FAB
+  name: FABRITY
+  sector: oprogramowanie
+- symbol: FSG
+  name: FASING
+  sector: urządzenia mechaniczne
+- symbol: FEE
+  name: FEERUM
+  sector: urządzenia mechaniczne
+- symbol: FRO
+  name: FERRO
+  sector: materiały budowlane
+- symbol: FON
+  name: FON
+  sector: Pośrednictwo finansowe
+- symbol: FHB
+  name: FOODHUB
+  sector: żywność
+- symbol: FTE
+  name: FORTE
+  sector: meble i dywany
+- symbol: GOP
+  name: GAMEOPS
+  sector: Gry
+- symbol: GIF
+  name: GAMFACTOR
+  sector: Gry
+- symbol: GMT
+  name: GENOMTEC
+  sector: Biotechnologia
+- symbol: GTN
+  name: GETIN
+  sector: banki komercyjne
+- symbol: GPW
+  name: GPW
+  sector: giełdy i biura maklerskie
+- symbol: GRX
+  name: GREENX
+  sector: górnictwo węgla
+- symbol: GEA
+  name: GRENEVIA
+  sector: urządzenia mechaniczne
+- symbol: GRN
+  name: GRODNO
+  sector: artykuły elektryczne
+- symbol: ATT
+  name: GRUPAAZOTY
+  sector: chemia podstawowa
+- symbol: GPP
+  name: GRUPRACUJ
+  sector: informatyka - pozostałe
+- symbol: GTC
+  name: GTC
+  sector: wynajem nieruchomości
+- symbol: BHW
+  name: HANDLOWY
+  sector: banki komercyjne
+- symbol: HRP
+  name: HARPER
+  sector: kosmetyki i chemia gospodarcza
+- symbol: HEL
+  name: HELIO
+  sector: żywność
+- symbol: HRS
+  name: HERKULES
+  sector: budownictwo - pozostałe
+- symbol: HUG
+  name: HUUUGE
+  sector: Gry
+- symbol: HDR
+  name: HYDROTOR
+  sector: urządzenia mechaniczne
+- symbol: IBS
+  name: IBSM
+  sector: Leasing i faktoring
+- symbol: IDM
+  name: IDMSA
+  sector: pozostałe
+- symbol: IFC
+  name: IFCAPITAL
+  sector: Pośrednictwo finansowe
+- symbol: IFI
+  name: IFIRMA
+  sector: oprogramowanie
+- symbol: IFR
+  name: IFSA
+  sector: Pośrednictwo finansowe
+- symbol: IMC
+  name: IMCOMPANY
+  sector: produkcja rolna i rybołówstwo
+- symbol: GKI
+  name: IMMOBILE
+  sector: Działalność inwestycyjna
+- symbol: IMP
+  name: IMPERIO
+  sector: Działalność inwestycyjna
+- symbol: IMS
+  name: IMS
+  sector: media - pozostałe
+- symbol: INC
+  name: INC
+  sector: Działalność inwestycyjna
+- symbol: ING
+  name: INGBSK
+  sector: banki komercyjne
+- symbol: INP
+  name: INPRO
+  sector: sprzedaż nieruchomości
+- symbol: INK
+  name: INSTALKRK
+  sector: budownictwo przemysłowe
+- symbol: ITB
+  name: INTERBUD
+  sector: sprzedaż nieruchomości
+- symbol: CAR
+  name: INTERCARS
+  sector: części samochodowe
+- symbol: IPO
+  name: INTERSPPL
+  sector: odzież i obuwie
+- symbol: INL
+  name: INTROL
+  sector: urządzenia mechaniczne
+- symbol: IPE
+  name: IPOPEMA
+  sector: giełdy i biura maklerskie
+- symbol: IZO
+  name: IZOLACJA
+  sector: materiały budowlane
+- symbol: IZS
+  name: IZOSTAL
+  sector: wyroby metalowe
+- symbol: JRH
+  name: JRH
+  sector: Działalność inwestycyjna
+- symbol: JSW
+  name: JSW
+  sector: górnictwo węgla
+- symbol: JWW
+  name: JWWINVEST
+  sector: urządzenia mechaniczne
+- symbol: KCI
+  name: KCI
+  sector: wydawnictwa
+- symbol: KER
+  name: KERNEL
+  sector: żywność
+- symbol: KTY
+  name: KETY
+  sector: hutnictwo metali nieżelaznych
+- symbol: KGH
+  name: KGHM
+  sector: górnictwo metali
+- symbol: KGL
+  name: KGL
+  sector: chemikalia
+- symbol: KPL
+  name: KINOPOL
+  sector: radio i telewizja
+- symbol: KGN
+  name: KOGENERA
+  sector: energetyka
+- symbol: KMP
+  name: KOMPAP
+  sector: papier i opakowania
+- symbol: KOM
+  name: KOMPUTRON
+  sector: elektronika użytkowa
+- symbol: KPD
+  name: KPPD
+  sector: drewno
+- symbol: KCH
+  name: KRAKCHEM
+  sector: chemikalia
+- symbol: KRK
+  name: KRKA
+  sector: Produkcja leków
+- symbol: KRU
+  name: KRUK
+  sector: Wierzytelności
+- symbol: KVT
+  name: KRVITAMIN
+  sector: napoje
+- symbol: KSG
+  name: KSGAGRO
+  sector: produkcja rolna i rybołówstwo
+- symbol: LRQ
+  name: LARQ
+  sector: reklama i marketing
+- symbol: LEN
+  name: LENA
+  sector: urządzenia elektryczne
+- symbol: LTX
+  name: LENTEX
+  sector: zaopatrzenie przedsiębiorstw - pozostałe
+- symbol: LES
+  name: LESS
+  sector: Handel internetowy
+- symbol: LBT
+  name: LIBET
+  sector: materiały budowlane
+- symbol: LKD
+  name: LOKUM
+  sector: sprzedaż nieruchomości
+- symbol: LPP
+  name: LPP
+  sector: odzież i obuwie
+- symbol: LSI
+  name: LSISOFT
+  sector: oprogramowanie
+- symbol: LBW
+  name: LUBAWA
+  sector: odzież i kosmetyki - pozostałe
+- symbol: MAB
+  name: MABION
+  sector: Produkcja leków
+- symbol: MAK
+  name: MAKARONPL
+  sector: żywność
+- symbol: MGT
+  name: MANGATA
+  sector: wyroby metalowe
+- symbol: MVP
+  name: MARVIPOL
+  sector: wynajem nieruchomości
+- symbol: MXC
+  name: MAXCOM
+  sector: sprzęt elektryczny i elektroniczny
+- symbol: MBK
+  name: MBANK
+  sector: banki komercyjne
+- symbol: MBW
+  name: MBWS
+  sector: napoje
+- symbol: MCI
+  name: MCI
+  sector: Działalność inwestycyjna
+- symbol: MCR
+  name: MCR
+  sector: materiały budowlane
+- symbol: MDI
+  name: MDIENERGIA
+  sector: inżynieria lądowa i wodna
+- symbol: MDG
+  name: MEDICALG
+  sector: Sprzęt i materiały medyczne
+- symbol: ICE
+  name: MEDINICE
+  sector: Ochrona zdrowia - pozostałe
+- symbol: MNC
+  name: MENNICA
+  sector: hutnictwo metali nieżelaznych
+- symbol: MRC
+  name: MERCATOR
+  sector: Sprzęt i materiały medyczne
+- symbol: MEX
+  name: MEXPOLSKA
+  sector: hotele i restauracje
+- symbol: MFO
+  name: MFO
+  sector: materiały budowlane
+- symbol: MLK
+  name: MILKILAND
+  sector: żywność
+- symbol: MIL
+  name: MILLENNIUM
+  sector: banki komercyjne
+- symbol: MIR
+  name: MIRACULUM
+  sector: kosmetyki i chemia gospodarcza
+- symbol: MRB
+  name: MIRBUD
+  sector: budownictwo ogólne
+- symbol: MLG
+  name: MLPGROUP
+  sector: wynajem nieruchomości
+- symbol: MLS
+  name: MLSYSTEM
+  sector: energia odnawialna
+- symbol: MBR
+  name: MOBRUK
+  sector: Recykling
+- symbol: MOJ
+  name: MOJ
+  sector: urządzenia mechaniczne
+- symbol: MOL
+  name: MOL
+  sector: wydobycie i produkcja
+- symbol: MOC
+  name: MOLECURE
+  sector: Biotechnologia
+- symbol: MON
+  name: MONNARI
+  sector: odzież i obuwie
+- symbol: MSP
+  name: MOSTALPLC
+  sector: budownictwo przemysłowe
+- symbol: MSW
+  name: MOSTALWAR
+  sector: budownictwo przemysłowe
+- symbol: MSZ
+  name: MOSTALZAB
+  sector: budownictwo przemysłowe
+- symbol: MOV
+  name: MOVIEGAMES
+  sector: Gry
+- symbol: MUR
+  name: MURAPOL
+  sector: sprzedaż nieruchomości
+- symbol: MZA
+  name: MUZA
+  sector: wydawnictwa
+- symbol: MWT
+  name: MWTRADE
+  sector: Leasing i faktoring
+- symbol: NNG
+  name: NANOGROUP
+  sector: Biotechnologia
+- symbol: NEU
+  name: NEUCA
+  sector: Dystrybucja leków
+- symbol: NWG
+  name: NEWAG
+  sector: środki transportu
+- symbol: NXG
+  name: NEXITY
+  sector: Usługi dla przedsiębiorstw
+- symbol: NCL
+  name: NOCTILUCA
+  sector: Nowe technologie
+- symbol: NTU
+  name: NOVATURAS
+  sector: biura podróży
+- symbol: NVG
+  name: NOVAVISGR
+  sector: energia odnawialna
+- symbol: NVT
+  name: NOVITA
+  sector: zaopatrzenie przedsiębiorstw - pozostałe
+- symbol: NTC
+  name: NTCAPITAL
+  sector: Działalność inwestycyjna
+- symbol: NTT
+  name: NTTSYSTEM
+  sector: sprzęt informatyczny
+- symbol: ODL
+  name: ODLEWNIE
+  sector: hutnictwo żelaza i stali
+- symbol: OND
+  name: ONDE
+  sector: energia odnawialna
+- symbol: ONO
+  name: ONESANO
+  sector: Biotechnologia
+- symbol: OPN
+  name: OPONEO.PL
+  sector: Handel internetowy
+- symbol: OPM
+  name: OPTEAM
+  sector: oprogramowanie
+- symbol: OPL
+  name: ORANGEPL
+  sector: Telekomunikacja
+- symbol: OPG
+  name: ORCOGROUP
+  sector: wynajem nieruchomości
+- symbol: OTS
+  name: OTLOG
+  sector: transport
+- symbol: OTM
+  name: OTMUCHOW
+  sector: żywność
+- symbol: NVA
+  name: PANOVA
+  sector: budownictwo ogólne
+- symbol: PAS
+  name: PASSUS
+  sector: oprogramowanie
+- symbol: PAT
+  name: PATENTUS
+  sector: urządzenia mechaniczne
+- symbol: PCX
+  name: PCCEXOL
+  sector: chemia specjalistyczna
+- symbol: PCR
+  name: PCCROKITA
+  sector: chemia podstawowa
+- symbol: PCF
+  name: PCFGROUP
+  sector: Gry
+- symbol: PBX
+  name: PEKABEX
+  sector: materiały budowlane
+- symbol: PEO
+  name: PEKAO
+  sector: banki komercyjne
+- symbol: PEP
+  name: PEP
+  sector: energetyka
+- symbol: PCO
+  name: PEPCO
+  sector: artykuły codziennego użytku
+- symbol: PPS
+  name: PEPEES
+  sector: napoje
+- symbol: PGE
+  name: PGE
+  sector: energetyka
+- symbol: PGV
+  name: PGFGROUP
+  sector: Działalność inwestycyjna
+- symbol: PHR
+  name: PHARMENA
+  sector: Produkcja leków
+- symbol: PHN
+  name: PHN
+  sector: wynajem nieruchomości
+- symbol: PEN
+  name: PHOTON
+  sector: energia odnawialna
+- symbol: PJP
+  name: PJPMAKRUM
+  sector: budownictwo przemysłowe
+- symbol: PKN
+  name: PKNORLEN
+  sector: wydobycie i produkcja
+- symbol: PKO
+  name: PKOBP
+  sector: banki komercyjne
+- symbol: PKP
+  name: PKPCARGO
+  sector: transport
+- symbol: PLW
+  name: PLAYWAY
+  sector: Gry
+- symbol: PLZ
+  name: PLAZACNTR
+  sector: wynajem nieruchomości
+- symbol: PGM
+  name: PMPG
+  sector: wydawnictwa
+- symbol: PCE
+  name: POLICE
+  sector: chemia podstawowa
+- symbol: PXM
+  name: POLIMEXMS
+  sector: budownictwo przemysłowe
+- symbol: PTG
+  name: POLTREG
+  sector: Biotechnologia
+- symbol: PWX
+  name: POLWAX
+  sector: chemia specjalistyczna
+- symbol: PRI
+  name: PRAGMAINK
+  sector: Wierzytelności
+- symbol: PRM
+  name: PROCHEM
+  sector: budownictwo przemysłowe
+- symbol: PRT
+  name: PROTEKTOR
+  sector: odzież i obuwie
+- symbol: PTW
+  name: PTWP
+  sector: wydawnictwa
+- symbol: ZAP
+  name: PULAWY
+  sector: chemia podstawowa
+- symbol: PUR
+  name: PURE
+  sector: Biotechnologia
+- symbol: PZU
+  name: PZU
+  sector: firmy ubezpieczeniowe
+- symbol: QNA
+  name: QNATECHNO
+  sector: Nowe technologie
+- symbol: QRS
+  name: QUERCUS
+  sector: zarządzanie aktywami
+- symbol: RAF
+  name: RAFAMET
+  sector: urządzenia mechaniczne
+- symbol: RBW
+  name: RAINBOW
+  sector: biura podróży
+- symbol: RNK
+  name: RANKPROGR
+  sector: wynajem nieruchomości
+- symbol: RWL
+  name: RAWLPLUG
+  sector: wyroby metalowe
+- symbol: RNC
+  name: REINO
+  sector: Działalność inwestycyjna
+- symbol: RLP
+  name: RELPOL
+  sector: urządzenia elektryczne
+- symbol: RMK
+  name: REMAK
+  sector: budownictwo przemysłowe
+- symbol: RND
+  name: RENDER
+  sector: Gry
+- symbol: RPC
+  name: ROPCZYCE
+  sector: materiały budowlane
+- symbol: RVU
+  name: RYVU
+  sector: Biotechnologia
+- symbol: SNK
+  name: SANOK
+  sector: części samochodowe
+- symbol: SPL
+  name: SANPL
+  sector: banki komercyjne
+- symbol: SAN
+  name: SANTANDER
+  sector: banki komercyjne
+- symbol: SNW
+  name: SANWIL
+  sector: odzież i obuwie
+- symbol: SCP
+  name: SCPFL
+  sector: Biotechnologia
+- symbol: SWG
+  name: SECOGROUP
+  sector: urządzenia mechaniczne
+- symbol: SEK
+  name: SEKO
+  sector: żywność
+- symbol: SEL
+  name: SELENAFM
+  sector: materiały budowlane
+- symbol: SLV
+  name: SELVITA
+  sector: Biotechnologia
+- symbol: SFS
+  name: SFINKS
+  sector: hotele i restauracje
+- symbol: SHO
+  name: SHOPER
+  sector: oprogramowanie
+- symbol: SVRS
+  name: SILVAIR-REGS
+  sector: oprogramowanie
+- symbol: SFG
+  name: SILVANO
+  sector: odzież i obuwie
+- symbol: SIM
+  name: SIMFABRIC
+  sector: Gry
+- symbol: SKH
+  name: SKARBIEC
+  sector: zarządzanie aktywami
+- symbol: SKL
+  name: SKYLINE
+  sector: Działalność inwestycyjna
+- symbol: SKA
+  name: SNIEZKA
+  sector: materiały budowlane
+- symbol: SVE
+  name: SNTVERSE
+  sector: Produkcja leków
+- symbol: SON
+  name: SONEL
+  sector: urządzenia elektryczne
+- symbol: SPH
+  name: SOPHARMA
+  sector: Produkcja leków
+- symbol: SPR
+  name: SPYROSOFT
+  sector: oprogramowanie
+- symbol: STX
+  name: STALEXP
+  sector: transport i logistyka - pozostałe
+- symbol: STP
+  name: STALPROD
+  sector: hutnictwo żelaza i stali
+- symbol: STF
+  name: STALPROFI
+  sector: wyroby hutnicze
+- symbol: ZUK
+  name: STAPORKOW
+  sector: wyroby metalowe
+- symbol: SNX
+  name: SUNEX
+  sector: urządzenia elektryczne
+- symbol: SGN
+  name: SYGNITY
+  sector: systemy informatyczne
+- symbol: SNT
+  name: SYNEKTIK
+  sector: Biotechnologia
+- symbol: TLX
+  name: TALEX
+  sector: systemy informatyczne
+- symbol: TAR
+  name: TARCZYNSKI
+  sector: żywność
+- symbol: TMR
+  name: TATRY
+  sector: hotele i restauracje
+- symbol: TPE
+  name: TAURONPE
+  sector: energetyka
+- symbol: THG
+  name: TENDERHUT
+  sector: Nowe technologie
+- symbol: TRR
+  name: TERMOREX
+  sector: dystrybucja paliw i gazu
+- symbol: TSG
+  name: TESGAS
+  sector: inżynieria lądowa i wodna
+- symbol: TXT
+  name: TEXT
+  sector: oprogramowanie
+- symbol: TOR
+  name: TORPOL
+  sector: inżynieria lądowa i wodna
+- symbol: TOA
+  name: TOYA
+  sector: handel hurtowy - pozostałe
+- symbol: TRK
+  name: TRAKCJA
+  sector: inżynieria lądowa i wodna
+- symbol: TRN
+  name: TRANSPOL
+  sector: transport
+- symbol: TEN
+  name: TSGAMES
+  sector: Gry
+- symbol: ULM
+  name: ULMA
+  sector: materiały budowlane
+- symbol: ULG
+  name: ULTGAMES
+  sector: Gry
+- symbol: UNF
+  name: UNFOLD
+  sector: Działalność inwestycyjna
+- symbol: UNI
+  name: UNIBEP
+  sector: budownictwo ogólne
+- symbol: UCG
+  name: UNICREDIT
+  sector: banki komercyjne
+- symbol: UNT
+  name: UNIMOT
+  sector: dystrybucja paliw i gazu
+- symbol: URT
+  name: URTESTE
+  sector: Biotechnologia
+- symbol: VRC
+  name: VERCOM
+  sector: systemy informatyczne
+- symbol: VGO
+  name: VIGOPHOTN
+  sector: Nowe technologie
+- symbol: VIN
+  name: VINDEXUS
+  sector: Wierzytelności
+- symbol: GVT
+  name: VIRTUS
+  sector: energia odnawialna
+- symbol: VVD
+  name: VIVID
+  sector: Gry
+- symbol: VOT
+  name: VOTUM
+  sector: ubezpieczenia - pozostałe
+- symbol: VOX
+  name: VOXEL
+  sector: Sprzęt i materiały medyczne
+- symbol: VRG
+  name: VRG
+  sector: odzież i obuwie
+- symbol: WXF
+  name: WARIMPEX
+  sector: wynajem nieruchomości
+- symbol: WAS
+  name: WASKO
+  sector: systemy informatyczne
+- symbol: WWL
+  name: WAWEL
+  sector: żywność
+- symbol: WLT
+  name: WIELTON
+  sector: środki transportu
+- symbol: WIK
+  name: WIKANA
+  sector: sprzedaż nieruchomości
+- symbol: WPL
+  name: WIRTUALNA
+  sector: portale internetowe
+- symbol: WTN
+  name: WITTCHEN
+  sector: odzież i obuwie
+- symbol: WPR
+  name: WOODPCKR
+  sector: oprogramowanie
+- symbol: XPL
+  name: XPLUS
+  sector: informatyka - pozostałe
+- symbol: XTB
+  name: XTB
+  sector: giełdy i biura maklerskie
+- symbol: XTP
+  name: XTPL
+  sector: Nowe technologie
+- symbol: YAN
+  name: YANOSIK
+  sector: oprogramowanie
+- symbol: YRL
+  name: YARRL
+  sector: systemy informatyczne
+- symbol: ZAB
+  name: ZABKA
+  sector: artykuły codziennego użytku
+- symbol: ZMT
+  name: ZAMET
+  sector: urządzenia mechaniczne
+- symbol: ZEP
+  name: ZEPAK
+  sector: energetyka
+- symbol: ZRE
+  name: ZREMB
+  sector: urządzenia mechaniczne
+- symbol: ZUE
+  name: ZUE
+  sector: instalacje budowlane i telekomunikacyjne
